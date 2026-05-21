@@ -9,7 +9,7 @@ add_definitions(-D_WIN32_WINNT=0x0601)
 add_definitions(-DWIN32_LEAN_AND_MEAN)
 
 # --- RUTA DE OPENCV ESTÁTICO ---
-set(OPENCV_INSTALL_DIR "C:/opencv_static/install")
+set(OPENCV_INSTALL_DIR "/home/jhuniorm/Proyecto_trabajo/labC/opencv_static/install")
 
 include_directories(include)
 include_directories("${OPENCV_INSTALL_DIR}/include")
