@@ -1,0 +1,23 @@
+# ninja log v6
+16	328	8010056866542275	C:/Users/zahid/Desktop/Keylogger/cmake-build-release/cmake_install.cmake	ab8a574bfbc85ffc
+175	11358	8010053769340165	CMakeFiles/Keylogger.dir/src/KeyHook.cpp.obj	f96441bb59b16cc9
+1332	12249	7988810029653709	CMakeFiles/Keylogger.dir/src/Camera.cpp.obj	ae9246a9d4a8be6d
+200	8003	8004855917675767	CMakeFiles/Keylogger.dir/src/Mailer.cpp.obj	131bd5772b59baba
+16	328	8010056866784122	build.ninja	ab8a574bfbc85ffc
+144	16177	8010053769016092	CMakeFiles/Keylogger.dir/src/main.cpp.obj	4a21b3fe669207e
+39	11394	8010055641310692	CMakeFiles/Keylogger.dir/src/Utils.cpp.obj	89ccad7b18ab88e2
+45	3506	7989379968951302	CMakeFiles/Keylogger.dir/src/Screen.cpp.obj	cf0d42ed3a948163
+13549	16222	8010016349919426	Keylogger.exe	546110e48d071ed0
+3	19	7988715056869765	clean	18985f9f00b1b1db
+268	12380	8010053770257060	CMakeFiles/Keylogger.dir/src/Crypto.cpp.obj	e3fbcca7ee03ea7f
+302	11364	8010053770591329	CMakeFiles/Keylogger.dir/src/Audio.cpp.obj	88658c21d025717e
+284	11465	8010053770435025	CMakeFiles/Keylogger.dir/src/Clipboard.cpp.obj	1c4122ec2f1ef14a
+63	4215	8010057025988657	Keylogger.exe	5b92025e08eaca59
+22	4019	8010090469384740	CMakeFiles/Keylogger.dir/src/Utils.cpp.obj	89ccad7b18ab88e2
+4020	5392	8010090509365652	Keylogger.exe	5b92025e08eaca59
+14	3905	8010093209984048	CMakeFiles/Keylogger.dir/src/Utils.cpp.obj	89ccad7b18ab88e2
+3906	5391	8010093248896114	Keylogger.exe	5b92025e08eaca59
+21	3785	8010095919002250	CMakeFiles/Keylogger.dir/src/Utils.cpp.obj	89ccad7b18ab88e2
+3785	4811	8010095956642570	Keylogger.exe	5b92025e08eaca59
+12	5019	8010147151380098	CMakeFiles/Keylogger.dir/src/Utils.cpp.obj	89ccad7b18ab88e2
+5020	6428	8010147201452402	Keylogger.exe	5b92025e08eaca59
